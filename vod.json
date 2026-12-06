@@ -1,0 +1,26 @@
+[
+  {
+    "name": "蜜源",
+    "url": "https://iqiyizyapi.com/api.php/provide/vod",
+    "detail": "https://iqiyizyapi.com",
+    "isAdult": false
+  },
+  {
+    "name": "🎬-爱奇艺-",
+    "url": "https://iqiyizyapi.com/api.php/provide/vod",
+    "detail": "https://iqiyizyapi.com",
+    "isAdult": false
+  },
+  {
+    "name": "🎬魔都资源",
+    "url": "https://www.mdzyapi.com/api.php/provide/vod",
+    "detail": "https://www.moduzy.net",
+    "isAdult": false
+  },
+  {
+    "name": "🎬魔都动漫",
+    "url": "https://caiji.moduapi.cc/api.php/provide/vod",
+    "detail": "https://caiji.moduapi.cc",
+    "isAdult": false
+  }
+]
