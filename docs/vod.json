@@ -1,4 +1,9 @@
 [
+      {
+      "name": "暴风",
+      "url": "https://bfzyapi.com/api.php/provide/vod/",
+      "isAdult": false
+    },
   {
     "name": "🎬-爱奇艺-",
     "url": "https://iqiyizyapi.com/api.php/provide/vod",
