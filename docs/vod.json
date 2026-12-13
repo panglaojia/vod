@@ -1,23 +1,35 @@
-[
+{
+  "name": "虎牙+豪华+爱奇艺+光速+暴风+魔都",
+  "sources": [
+    {
+      "name": "虎牙资源",
+      "url": "https://www.huyaapi.com/api.php/provide/vod/"
+    },
+    {
+      "name": "豪华资源",
+      "url": "https://hhzyapi.com/api.php/provide/vod/"
+    },
+    {
+      "name": "🎬-爱奇艺-",
+      "url": "https://iqiyizyapi.com/api.php/provide/vod",
+      "detail": "https://iqiyizyapi.com",
+      "isAdult": false
+    },
     {
       "name": "光速资源",
-      "url": "https://api.guangsuapi.com/api.php/provide/vod"
+      "url": "https://api.guangsuapi.com/api.php/provide/vod",
+      "isAdult": false
     },
-   {
+    {
       "name": "暴风",
       "url": "https://bfzyapi.com/api.php/provide/vod/",
       "isAdult": false
     },
-  {
-    "name": "🎬-爱奇艺-",
-    "url": "https://iqiyizyapi.com/api.php/provide/vod",
-    "detail": "https://iqiyizyapi.com",
-    "isAdult": false
-  },
-  {
-    "name": "🎬魔都资源",
-    "url": "https://www.mdzyapi.com/api.php/provide/vod",
-    "detail": "https://www.moduzy.net",
-    "isAdult": false
-  }
-]
+    {
+      "name": "🎬魔都资源",
+      "url": "https://www.mdzyapi.com/api.php/provide/vod",
+      "detail": "https://www.moduzy.net",
+      "isAdult": false
+    }
+  ]
+}
