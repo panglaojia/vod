@@ -3,11 +3,11 @@
   "sources": [
     {
       "name": "虎牙资源",
-      "url": "https://www.huyaapi.com/api.php/provide/vod/"
+      "url": "https://www.huyaapi.com/api.php/provide/vod"
     },
     {
       "name": "豪华资源",
-      "url": "https://hhzyapi.com/api.php/provide/vod/"
+      "url": "https://hhzyapi.com/api.php/provide/vod"
     },
     {
       "name": "🎬-爱奇艺-",
